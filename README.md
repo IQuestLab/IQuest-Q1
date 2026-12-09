@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/IQuestLab/IQuest-Q1"><img src="https://img.shields.io/badge/GitHub-IQuest--Q1-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub: IQuest-Q1"></a>
   <a href="https://huggingface.co/IQuestLab/IQuest-Q1"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-IQuest--Q1-ffc107?color=ffc107&logoColor=white" alt="Hugging Face: IQuest-Q1"></a>
+  <a href="https://arxiv.org/abs/2610.30949"><img src="https://img.shields.io/badge/arXiv-2610.30949-b31b1b?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv: 2610.30949"></a>
 </p>
 
 <p align="center">
@@ -12,6 +13,7 @@
   <a href="#performance">Performance</a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="#deployment">Deployment</a> ·
+  <a href="#citation">Citation</a> ·
   <a href="#limitations">Limitations</a> ·
   <a href="#contact-us">Contact Us</a>
 </p>
@@ -285,6 +287,23 @@ EOF
 EOF
   codex --model "$MODEL_ID"
 )
+```
+
+## Citation
+
+If you find IQuest-Q1 useful in your research or applications, please cite the [technical report](https://arxiv.org/abs/2610.30949). Machine-readable citation metadata (with the full author list) is available in [`CITATION.cff`](CITATION.cff).
+
+```bibtex
+@misc{iquest2026iquestq1,
+  title         = {IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  author        = {IQuest Team},
+  year          = {2026},
+  eprint        = {2610.30949},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2610.30949},
+  url           = {https://arxiv.org/abs/2610.30949}
+}
 ```
 
 ## Limitations
